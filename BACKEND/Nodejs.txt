@@ -3,14 +3,4 @@ popular -- it is used in server side programming
 
 Lets start with Nodejs
 
-//Library - prewritten code that can be used to perform a particular task; eg : Axios
-//Framework - prewritten code that provides a structure for developing applications Eg : Express
-
-Express - nodejs web application framework that helps make us web application
-It is used as server side programming.
-
-4 uses 
-1.Listen incoming requests
-2.Parse requests
-3.To match response with routes
-4.send suitable response 
+ 

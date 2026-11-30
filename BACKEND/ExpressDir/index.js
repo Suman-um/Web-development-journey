@@ -14,9 +14,54 @@ app.listen(port , () =>
     console.log(`Server is running on port ${port}`) ;
 }) ;
 
-app.use((req, res) =>
+//this is for all the requests that are coming to the server, we can use app.use() method to handle them.
+
+// app.use((req, res) =>
+// {
+//     //console.log(req) ;
+//     console.log("request recieved") ;
+
+//     //Simple text response
+
+//     // res.send("This is a basic response") ;
+
+//     //JSON response 
+//     // res.send({
+//     //   name : "Apple" ,
+//     //   color : "red" 
+//     // }
+
+//      //HTML response
+//     let code = "<h1> This is a basic HTML response </h1>"
+//     + "<p>Hi this is Suman and im learning Backend</p>" ;
+                
+//     res.send(code) ;
+// }) ;
+
+
+//app.get is for specific requests(routes) that are coming to the server, we can use app.get() method to handle them.
+app.get("/" , (req , res) =>
 {
-    console.log("request recieved") ;
+    res.send("You contacted root path") ;
 }) ;
 
+app.get("/apple" , (req , res) =>
+{
+    res.send("You contacted apple path") ;
+});
 
+app.get("/orange" , (req , res) =>
+{
+    res.send("You contacted orange path") ;
+}
+) ;
+
+// app.get("*" ,(req , res) =>
+// {
+//     res.send("Invalid path") ;
+// });
+
+app.post("/" , (req , res) =>
+{
+    res.send("You contacted root path with POST method") ;
+})
