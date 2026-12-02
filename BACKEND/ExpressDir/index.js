@@ -52,7 +52,7 @@ app.get("/apple" , (req , res) =>
 
 app.get("/orange" , (req , res) =>
 {
-    res.send("You contacted orange path") ;
+    res.send("You contacted orange colour path") ;
 }
 ) ;
 
@@ -65,3 +65,24 @@ app.post("/" , (req , res) =>
 {
     res.send("You contacted root path with POST method") ;
 })
+
+app.get("/:username/:id" , (req , res) =>
+{
+    // console.log(req.params) ;
+    // res.send("Hello I am root") ;
+    let {username , id} = req.params ;
+    res.send(`Hello ${username} your id is ${id}`) ;
+})
+
+app.get("/search" , (req , res) =>
+{
+    // console.log(req.query) ;
+    // res.send("no resuts") ;
+    let {q} = req.query ;
+    res.send(`<h1>Search results for ${q}</h1>`);
+})
+
+//But in real world applications , the entire web page is sent as
+//a web page to the client and the client renders it in the browser.
+
+

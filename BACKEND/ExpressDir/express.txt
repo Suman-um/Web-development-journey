@@ -9,3 +9,10 @@ It is used as server side programming.
 2.Parse requests
 3.To match response with routes
 4.send suitable response
+
+Nodemon - to automatically restart server among code changes
+In node.js we had to manually restart the server everytime after the code is changed.
+
+Templating - blueprint of a page For Eg : Instagram account page is same for everybody 
+Eg : Embedded JS Templates - simple templating language that lets you generate HTML markup language
+with plain JS.
