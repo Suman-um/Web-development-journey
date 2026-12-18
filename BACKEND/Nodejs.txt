@@ -1,6 +1,14 @@
-Nodejs - it is a JS runtime environment - not a language not a library not a framework.
+Nodejs - it is a JS runtime environment -
+ not a language not a library not a framework running outside a browser
 popular -- it is used in server side programming 
 
 Lets start with Nodejs
+
+Even the VS code is built on Nodejs
+
+Node REPL  -- Read evaluate Print Loop 
+The Node.js REPL (Read-Eval-Print Loop) is an 
+interactive command-line shell built into Node.js that lets you
+ type and run JavaScript code directly without saving it to a file first.
 
  

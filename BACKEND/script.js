@@ -15,7 +15,13 @@
 // process.argv - returns an array containing command-line args 
 // passed in Nodjs was launched.Node
 
-//console.log(process.argv) ;
+//console.log(process.argv) ; -- returns default array with node path and script path
+
+// let args = process.argv ;
+// for(let i=0 ; i<args.length ; i++)
+// {
+//     console.log(args[i]) ;
+// }
 
 //Basics of Node JS
 
